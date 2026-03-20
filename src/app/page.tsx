@@ -86,7 +86,7 @@ function ExpectationCard({ title, description, icon }: { title: string; descript
 
   return (
     <div
-      className={`glass-card rounded-2xl p-6 transition-all duration-300 cursor-pointer ${isHovered ? "scale-105 border-purple-500/50" : ""}`}
+      className={`glass-card rounded-2xl p-6 transition-all duration-300 cursor-pointer ${isHovered ? "scale-105 border-emerald-500/50" : ""}`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -129,13 +129,13 @@ export default function Home() {
   }, [clickCount]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 text-white overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-emerald-950 to-slate-900 text-white overflow-hidden">
       <Confetti />
 
       <div className="fixed inset-0 z-0 pointer-events-none">
-        <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-purple-600/20 rounded-full blur-[120px] animate-pulse"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-pink-600/20 rounded-full blur-[120px] animate-pulse" style={{ animationDelay: "1s" }}></div>
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-blue-600/15 rounded-full blur-[100px] animate-pulse" style={{ animationDelay: "2s" }}></div>
+        <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-emerald-600/20 rounded-full blur-[120px] animate-pulse"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-teal-600/20 rounded-full blur-[120px] animate-pulse" style={{ animationDelay: "1s" }}></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-green-600/15 rounded-full blur-[100px] animate-pulse" style={{ animationDelay: "2s" }}></div>
       </div>
 
       <div className="relative z-10 px-4 py-12 md:py-20">
@@ -143,14 +143,14 @@ export default function Home() {
 
           {/* Hero Section */}
           <section className="text-center mb-20 md:mb-32">
-            <div className="inline-block px-6 py-3 mb-8 rounded-full bg-gradient-to-r from-purple-500/20 to-pink-500/20 border border-purple-500/30 glass animate-pulse-glow">
+            <div className="inline-block px-6 py-3 mb-8 rounded-full bg-gradient-to-r from-emerald-500/20 to-teal-500/20 border border-emerald-500/30 glass animate-pulse-glow">
               <span className="text-xl md:text-2xl">🎉</span>
-              <span className="ml-2 text-purple-300 font-semibold text-lg md:text-xl">새로운 팀원 합류!</span>
+              <span className="ml-2 text-emerald-300 font-semibold text-lg md:text-xl">새로운 팀원 합류!</span>
               <span className="ml-2 text-xl md:text-2xl">🎉</span>
             </div>
 
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-orange-400 animate-gradient">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-green-400 to-teal-400 animate-gradient">
                 환영합니다!
               </span>
             </h1>
@@ -162,7 +162,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <button
                 onClick={triggerEasterEgg}
-                className="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg shadow-purple-500/30 active:scale-95"
+                className="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg shadow-emerald-500/30 active:scale-95"
               >
                 🎊 축하하기
               </button>
@@ -185,7 +185,7 @@ export default function Home() {
                 <p className="text-xl text-slate-300">
                   🤖 이 사이트는 순수 CSS 애니메이션으로 만들어졌습니다!
                 </p>
-                <p className="text-lg text-purple-400 mt-2">
+                <p className="text-lg text-emerald-400 mt-2">
                   Next.js + Tailwind CSS v4 = ❤️
                 </p>
               </div>
@@ -195,7 +195,7 @@ export default function Home() {
           {/* Welcome Cards Section */}
           <section className="mb-20 md:mb-32">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-              <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent">
                 팀원을 소개합니다
               </span>
             </h2>
@@ -224,7 +224,7 @@ export default function Home() {
           {/* Team Expectations Section */}
           <section className="mb-20 md:mb-32">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-              <span className="bg-gradient-to-r from-pink-400 to-orange-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-teal-400 to-green-400 bg-clip-text text-transparent">
                 팀에서 기대하는 것들
               </span>
             </h2>
@@ -271,19 +271,19 @@ export default function Home() {
               </h2>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 <div>
-                  <div className="text-4xl md:text-5xl font-bold text-purple-400">∞</div>
+                  <div className="text-4xl md:text-5xl font-bold text-emerald-400">∞</div>
                   <div className="text-slate-400 mt-2">가능성</div>
                 </div>
                 <div>
-                  <div className="text-4xl md:text-5xl font-bold text-pink-400">200%</div>
+                  <div className="text-4xl md:text-5xl font-bold text-green-400">200%</div>
                   <div className="text-slate-400 mt-2">열정</div>
                 </div>
                 <div>
-                  <div className="text-4xl md:text-5xl font-bold text-orange-400">999+</div>
+                  <div className="text-4xl md:text-5xl font-bold text-teal-400">999+</div>
                   <div className="text-slate-400 mt-2">기대</div>
                 </div>
                 <div>
-                  <div className="text-4xl md:text-5xl font-bold text-yellow-400">1</div>
+                  <div className="text-4xl md:text-5xl font-bold text-cyan-400">1</div>
                   <div className="text-slate-400 mt-2">伟大的チーム</div>
                 </div>
               </div>
@@ -294,14 +294,14 @@ export default function Home() {
           <section className="text-center mb-20">
             <div className="max-w-2xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-orange-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-emerald-400 via-green-400 to-teal-400 bg-clip-text text-transparent">
                   함께 만들어요!
                 </span>
               </h2>
               <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
                 희준이와 오형이의 합류로 우리 팀은 더욱 강해질 거예요!
                 <br />
-                <span className="text-purple-400 font-semibold">새로운 도전을 함께 즐기며 성장해나가길 기대합니다!</span>
+                <span className="text-emerald-400 font-semibold">새로운 도전을 함께 즐기며 성장해나가길 기대합니다!</span>
               </p>
               <div className="mt-8 text-4xl animate-float">
                 🚀✨💪
